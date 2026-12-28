@@ -1,0 +1,52 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{1}
+
+\bibitem{AB79}
+George~E. Andrews and David~M. Bressoud, \emph{Vanishing coefficients in
+  infinite product expansions}, J. Austral. Math. Soc. Ser. A \textbf{27}
+  (1979), no.~2, 199--202.
+
+\bibitem{CT24}
+Shane Chern and Dazhao Tang, \emph{General coefficient-vanishing results
+  associated with theta series}, Adv. in Appl. Math. \textbf{159} (2024), Paper
+  No. 102742, arXiv:2208.09882.
+
+\bibitem{Coo06}
+Shaun Cooper, \emph{The quintuple product identity}, Int. J. Number Theory
+  \textbf{2} (2006), no.~1, 115--161.
+
+\bibitem{DHMY26a}
+Taylor Daniels, Tim Huber, James McLaughlin, and Dongxi Ye, \emph{The
+  $p$-dissection of a product of quintuple products}, Res. Number Theory
+  \textbf{12} (2026), no.~4, Paper No. 111, arXiv:2603.04666.
+
+\bibitem{DHMY26b}
+\bysame, \emph{Vanishing coefficients in products of quintuple products}, 2026,
+  arXiv:2606.06701; version dated 11 December 2026 on the third author's web
+  page, listed there as submitted.
+
+\bibitem{DMcL25}
+Taylor Daniels and James McLaughlin, \emph{Vanishing coefficients in the series
+  expansion of some infinite products involving {L}egendre symbols}, In
+  preparation; cited in \cite{DHMY26a}.
+
+\bibitem{RS78}
+Bruce Richmond and George Szekeres, \emph{The {T}aylor coefficients of certain
+  infinite products}, Acta Sci. Math. (Szeged) \textbf{40} (1978), no.~3--4,
+  347--369.
+
+\bibitem{GH28877}
+{the-omega-institute/trureturing}, \emph{Open problem (preregistration): prove
+  {D}aniels--{H}uber--{M}c{L}aughlin--{Y}e {\S}5 first three-factor vanishing
+  assertion (arxiv:2606.06701v1)}, 2026, GitHub issue \#28877, opened 10
+  November 2026,
+  \url{https://github.com/the-omega-institute/trureturing/issues/28877};
+  informal, not peer reviewed.
+
+\end{thebibliography}

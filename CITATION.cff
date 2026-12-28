@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint."
+title: "A root criterion for vanishing coefficients in products of three quintuple products"
+type: software
+authors:
+  - family-names: Gallouin
+    given-names: David
+    affiliation: Independent researcher
+version: "1.0"
+license:
+  - CC-BY-4.0
+  - MIT
+preferred-citation:
+  type: article
+  title: "A root criterion for vanishing coefficients in products of three quintuple products"
+  authors:
+    - family-names: Gallouin
+      given-names: David
+  year: 2026
+  status: preprint

@@ -1,0 +1,11 @@
+c453f37e37cb57ceab52ff73514a2904e4fe411362669897332fc67bca43253d  ./.zenodo.json
+47c0b8c255e83b86285bafbb12e5f4455741a251c4ff245179ec5671aa0ae0d7  ./CITATION.cff
+4eeec897a6c0842cf6c5fed3aa8c2d82bce0ce8c8638e115e40d6c6308c18d76  ./LICENSE
+e4550f930e8afefd6c48acf0db7ec73b0539d9c5e8b75423448aa223e1a91ab8  ./LICENSE-CC-BY-4.0.md
+f8c1716e62d49dc47ee3d5cd9e092fcfe43bc4e566be5f033a40d378aeba8f56  ./README.md
+4f78c62db18aa36e1f43e3ee1c0097177dabe5be8ca6c4835cfc8b1e047c67b5  ./code/check_F.py
+43543cc636ea1d0c5540fb3963344cb34bedefe02f8456ea82438e4daac51bbc  ./results/check_F.txt
+698b8c6ed6276ee5398201f24e25418864cc20dad12af22f532e17c318c35fd6  ./source/references.bib
+83c6748b6ccff9568cd7244bdf0483ad77fed061d6008a721adc18109d6650f4  ./source/theorem_F.bbl
+9ce9ad7fabb07cfd2c47c929551bdd043b58cf129c3d1d7b6cc774061f2bc05a  ./source/theorem_F.tex
+b8cb3e9b8062e4ae4a6dcb5a52d021c4cf68f2d0a6ed22f7ceccc13e00767590  ./theorem_F.pdf

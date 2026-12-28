@@ -1,0 +1,308 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=0.95in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A root criterion for vanishing coefficients in products of three quintuple products},pdfauthor={David Gallouin},pdfsubject={Preprint, version 1.0, not peer reviewed},pdfkeywords={quintuple product, vanishing coefficients, ternary quadratic forms}}
+\newtheorem*{theoremF}{Theorem F}
+\newtheorem*{corollary}{Corollary}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\inv}[1]{\overline{#1}}
+\newcommand{\cc}{\mathcal C}
+\title[A ternary root criterion for vanishing coefficients]{A root criterion for vanishing coefficients in products of three quintuple products}
+\author{David Gallouin}
+\address{Independent researcher}
+\date{28 December 2026. Preprint, version 1.0. Not peer reviewed.}
+\subjclass[2020]{Primary 11F27; Secondary 05A17, 11E12, 11E25}
+\keywords{Quintuple product identity, vanishing coefficients, theta series, ternary quadratic forms, sums of three squares}
+\begin{document}
+\begin{abstract}
+Let $p\ge5$ be prime. We give a sufficient criterion for coefficient
+vanishing in arithmetic progressions modulo $p$ in a product of three
+quintuple products. A vector $v\in\Z x+p\Z^3$ of squared Euclidean norm
+$p$ or $2p$ gives two explicit residue classes, with vanishing or parity
+properties determined by congruences modulo $3$. In particular, every
+representation $a^2+b^2+c^2\in\{p,2p\}$ by positive integers gives an
+explicit vanishing progression. The proof uses the classical quintuple
+product expansion and two affine involutions of its ternary index set.
+\end{abstract}
+\maketitle
+
+\section{Introduction and statement}
+The study of vanishing coefficients in infinite product expansions
+goes back, in particular, to Richmond--Szekeres \cite{RS78} and
+Andrews--Bressoud \cite{AB79}; see also Chern--Tang \cite{CT24}.
+Daniels, Huber, McLaughlin and Ye \cite{DHMY26a,DHMY26b} give results
+for products of two quintuple products and report experiments for
+products of three. The present note establishes a sufficient ternary
+criterion, formulated in terms of short vectors in an integral lattice.
+
+Write $(z_1,\ldots,z_k;q)_\infty=\prod_{j=1}^k\prod_{m\ge0}(1-z_jq^m)$
+and adopt the normalization
+\[
+ Q(z,q)=(z,q/z,q;q)_\infty(qz^2,q/z^2;q^2)_\infty .
+\]
+For a prime $p\ge5$, an exponent vector $x=(x_1,x_2,x_3)\in\Z^3$, and
+$\varepsilon\in\{1,-1\}$, put
+\[
+ P_{x,\varepsilon}(q)=\prod_{i=1}^3 Q(\varepsilon q^{x_i},q^p)
+ =\sum_{N\in\Z} a_{x,\varepsilon}(N)q^N.
+\]
+This is a Laurent series bounded below, and is a power series if
+$0<2x_i<p$ for all $i$. We call a class $r\pmod p$ vanishing
+(respectively even) if every coefficient with $N\equiv r\pmod p$
+is zero (respectively divisible by $2$).
+
+Define $L_x=\Z x+p\Z^3$ and call a vector $v\in L_x$ a root if
+$|v|^2=cp$ with $c\in\{1,2\}$, where $|\cdot|$ denotes Euclidean norm.
+If a root exists, $v\equiv\lambda x\pmod p$ for some nonzero
+$\lambda\pmod p$: otherwise $p^2$ divides $|v|^2$. Consequently
+$|x|^2\equiv0\pmod p$ and $x\not\equiv0\pmod p$. The form
+$\ip{u}{u'}/p$ is integral on $L_x$, because its numerator is divisible
+by $p$ for all $u,u'\in L_x$. The index of $L_x$ in $\Z^3$ is $p^2$,
+so this integral form has Gram determinant $p$. In this normalization
+the root has squared norm $c$.
+
+Choose $\mu\in\Z$ with $\lambda\mu\equiv1\pmod p$ and write
+\[
+ s_x=x_1+x_2+x_3,\qquad
+ g=\ip{x}{v}/p,\qquad y=(x-\mu v)/p\in\Z^3 .
+\]
+Here $g\in\Z$ since $x\equiv\mu v\pmod p$. Define
+\begin{equation}\label{eq:classes}
+\begin{split}
+ r_1(v)&\equiv\inv2(s_x-6g\mu),\\
+ r_2(v)&\equiv\inv2(s_x+6c\mu^2-6g\mu)\pmod p,
+\end{split}
+\end{equation}
+where $\inv2$ is the inverse of $2$ modulo $p$. These classes are
+independent of the choice of lift of $\mu$, and unchanged by replacing
+$v$ by $-v$.
+
+\newpage
+\begin{theoremF}[ternary root criterion]\label{thm:F}
+Let $p\ge5$ be prime, $x\in\Z^3$ and let $v$ be a root of $x$ of level
+$c=|v|^2/p\in\{1,2\}$. Then $r_1(v)\ne r_2(v)$ modulo $p$, and:
+\begin{enumerate}
+\item[(a)] For $\varepsilon=1$: if $cp\equiv1\pmod3$, the class
+$r_1(v)$ vanishes and $r_2(v)$ is even. If $cp\equiv2\pmod3$, the class
+$r_2(v)$ vanishes, and $r_1(v)$ is even when $c=1$.
+\item[(b)] For $\varepsilon=-1$: if $p\equiv2\pmod3$, both classes
+$r_1(v)$ and $r_2(v)$ vanish. If $p\equiv1\pmod3$, the class $r_2(v)$
+is even, and so is $r_1(v)$ when $c=1$.
+\end{enumerate}
+\end{theoremF}
+The theorem asserts sufficiency, not necessity. Its proof is given
+below and does not rely on testing truncated power series.
+
+\section{Watson exponents and the reflection argument}
+Let $S=\{n\in\Z:n\equiv\pm1\pmod6\}$.
+Let $\chi_{-3}$ and $\chi_{-4}$ be the nontrivial characters modulo $3$
+and $4$, and let $\chi_{12}=\chi_{-3}\chi_{-4}$. The classical quintuple
+product identity (see Cooper \cite{Coo06} and \cite[Section 2]{DHMY26a})
+takes the form
+\begin{equation}\label{eq:watson}
+ Q(z,q)=\sum_{n\in S}\chi_{12}(n)(-z)^{(n+1)/2}q^{(n^2-1)/24}.
+\end{equation}
+Indeed, writing $n=6j-1$ and $n=6j+1$ gives respectively the two terms
+of $\sum_{j\in\Z}q^{j(3j-1)/2}z^{3j}(1-zq^j)$.
+Substitute $z=\varepsilon q^{x_i}$ and multiply three such series:
+\begin{equation}\label{eq:lattice-sum}
+ P_{x,\varepsilon}(q)=\sum_{n\in S^3} w_\varepsilon(n)q^{E_x(n)},
+\end{equation}
+where
+\[
+ E_x(n)=\sum_{i=1}^3\left(\frac{x_i(n_i+1)}2+
+                    \frac{p(n_i^2-1)}{24}\right),\qquad
+ w_\varepsilon(n)=\prod_{i=1}^3\chi_{12}(n_i)(-\varepsilon)^{(n_i+1)/2}.
+\]
+Since $n_i^2\equiv1\pmod{24}$ and $n_i$ is odd, $E_x$ is integer-valued.
+Completing the square gives
+\begin{equation}\label{eq:square}
+ E_x(n)=\frac p{24}\left|n+\frac{6x}{p}\right|^2+
+ \frac{s_x}{2}-\frac{p}{8}-\frac{3|x|^2}{2p}.
+\end{equation}
+Each level set is finite and the exponents are bounded below. If
+$0<2x_i<p$, all powers in the defining product factors are positive,
+so it is a power series with constant term $1$.
+The indices contributing to the residue class $r$ are exactly
+\[
+ \cc_r=\{n\in S^3:\ip{x}{n}\equiv2r-s_x\pmod p\}.
+\]
+The weights can be written
+\begin{equation}\label{eq:weights}
+ w_1(n)=-\prod_{i=1}^3\chi_{-3}(n_i),\qquad
+ w_{-1}(n)=\prod_{i=1}^3\chi_{-3}(n_i)\chi_{-4}(n_i),
+\end{equation}
+since $(-1)^{(n_i+1)/2}=-\chi_{-4}(n_i)$.
+If a bijection of $\cc_r$ preserves $E_x$ and reverses the weight,
+the corresponding coefficient sums vanish: it permutes each finite
+level set, so that each sum equals its own negative. Similarly, a
+fixed-point-free involution preserving the weight makes all these
+coefficients even.
+
+\begin{lemma}[residue calculation]\label{lem:residues}
+Suppose $|v|^2=cp$, $c\in\{1,2\}$, $n\in S^3$ and $k\in\Z$ satisfies
+$kcp\equiv2\ip{n}{v}\pmod{12}$. Then $m=n-kv\in S^3$, and
+\[
+ \frac{\prod_i\chi_{-3}(m_i)}{\prod_i\chi_{-3}(n_i)}
+ =\begin{cases}-1&cp\equiv1\pmod3,\\1&cp\equiv2\pmod3,\end{cases}
+ \qquad
+ \frac{\prod_i\chi_{-4}(m_i)}{\prod_i\chi_{-4}(n_i)}
+ =\begin{cases}-1&c=1,\\1&c=2.\end{cases}
+\]
+Moreover $k\equiv2\pmod4$ when $c=1$, and $k$ is even when $c=2$.
+\end{lemma}
+\begin{proof}
+Let $o$ be the number of odd coordinates of $v$. Then
+$o\equiv cp\pmod4$ and $\ip{n}{v}\equiv o\pmod2$.
+For $c=1$, $o$ is odd, so $kp\equiv2\pmod4$ and $k\equiv2\pmod4$.
+Every $m_i$ is odd, and $\chi_{-4}$ changes sign precisely at the odd
+coordinates of $v$. For $c=2$, $o=2$, and the congruence implies that
+$pk\equiv\ip{n}{v}\pmod6$, hence $k$ is even. The product of
+$\chi_{-4}$ is unchanged because either zero or two signs change.
+
+Let $A=\{i:3\nmid v_i\}$. Because $|A|\equiv cp\not\equiv0\pmod3$
+and $|A|\le3$, its size is one or two. Outside $A$ we have
+$m_i\equiv n_i\pmod3$.
+If $A=\{j\}$, then $k\equiv2n_jv_j\pmod3$ and $m_j\equiv-n_j$.
+If $A=\{j,l\}$, then $k\equiv n_jv_j+n_lv_l\pmod3$, so
+$m_j\equiv-v_jv_l n_l$ and $m_l\equiv-v_jv_l n_j$. Thus none of the
+$m_i$ is divisible by $3$, and the product of $\chi_{-3}$ changes sign
+in the first case only. The assertions follow.
+\end{proof}
+
+\section{Proof of Theorem F}
+For $v,\mu,y,g$ as above, put
+\[
+\begin{aligned}
+ k_1(n)&=\frac{2(\ip{n}{v}+6g)}{cp},&
+ T_1(n)&=n-k_1(n)v,\\
+ k_2(n)&=\frac{2\ip{n}{v}+12g-12c\mu}{cp},&
+ T_2(n)&=-n+k_2(n)v-12y .
+\end{aligned}
+\]
+Let $\sigma$ denote the orthogonal reflection in $v^\perp$ and
+$c_0=6x/p$. A direct substitution gives
+\[
+ T_1(n)+c_0=\sigma(n+c_0),\qquad T_2(n)+c_0=-\sigma(n+c_0).
+\]
+Indeed $\ip{c_0}{v}=6g$, and $2c_0=12\mu v/p+12y$. Both maps are
+involutions and preserve $E_x$ by \eqref{eq:square}.
+
+For $c\in\{1,2\}$, $k_1(n)$ is integral exactly when
+$\ip{n}{v}\equiv-6g\pmod p$. From $v\equiv\lambda x$ and
+$\lambda\mu\equiv1$ this is equivalent to $n\in\cc_{r_1(v)}$.
+Likewise $k_2(n)$ is integral exactly when
+$\ip{n}{v}\equiv6c\mu-6g\pmod p$, or $n\in\cc_{r_2(v)}$.
+The classes are distinct since $r_2-r_1\equiv3c\mu^2\not\equiv0\pmod p$.
+
+On each of its classes, $k_j(n)cp\equiv2\ip{n}{v}\pmod{12}$.
+Lemma~\ref{lem:residues} therefore shows that
+$T_1(n)\in S^3$ and, for $m=n-k_2(n)v$, that
+$T_2(n)=-m-12y\in S^3$. Because both maps preserve $E_x$, they preserve
+their respective residue classes and are involutions there.
+
+By \eqref{eq:weights} and Lemma~\ref{lem:residues}, $T_1$ reverses
+$w_1$ precisely when $cp\equiv1\pmod3$. Negation of all three
+coordinates changes the product of $\chi_{-3}$ by $-1$, and translation
+by $-12y$ does not change it. Thus $T_2$ reverses $w_1$ precisely
+when $cp\equiv2\pmod3$.
+For $w_{-1}$ the sign multiplier of $T_1$ is
+$(-1)^{[c=1]+[cp\equiv1\ (\mathrm{mod}\ 3)]}$, where brackets denote
+the indicator of a condition. This equals $-1$ exactly when
+$p\equiv2\pmod3$. Negation multiplies each of the two character
+products by $-1$, so $T_2$ has the same multiplier for $w_{-1}$.
+The sign-reversing assertions now follow from the finite coefficient
+sums following \eqref{eq:weights}.
+
+For parity, $T_1$ has no fixed points when $c=1$, because
+$k_1\equiv2\pmod4$. Also $k_2$ is always even. There is a coordinate
+$v_j$ divisible by $3$: otherwise $|v|^2\equiv0\pmod3$.
+If $T_2(n)=n$, then $n+6y=(k_2(n)/2)v$, implying $3\mid n_j$,
+which contradicts $n\in S^3$. Thus $T_2$ is fixed-point-free.
+When these maps preserve the weight, the pairing argument proves all
+the stated parity assertions. This completes the proof.\qed
+
+\section{An explicit consequence: sums of three squares}
+\begin{corollary}
+Let $a,b,c$ be positive integers satisfying
+$a^2+b^2+c^2=kp$, where $k\in\{1,2\}$ and $p\ge5$ is prime.
+Set $x=(a,b,c)$, $s=a+b+c$, and choose the residues
+\[
+ \rho_2\equiv\inv2 s,\qquad \rho_1\equiv\inv2 s-3k\pmod p.
+\]
+For $P_{x,1}$ the coefficients in the class $\rho_1$ vanish if
+$kp\equiv1\pmod3$ and those in $\rho_2$ vanish if $kp\equiv2\pmod3$.
+In the first case $\rho_2$ is even; in the second case $\rho_1$ is even
+if $k=1$.
+For $P_{x,-1}$ both classes vanish if $p\equiv2\pmod3$; if
+$p\equiv1\pmod3$, $\rho_2$ is even and $\rho_1$ is even when $k=1$.
+\end{corollary}
+\begin{proof}
+Use $v=x$ in Theorem F. Then $\lambda=\mu=1$, $g=k$ and $y=0$, so
+\eqref{eq:classes} gives the stated residues. For $p\ge7$ we have
+$a^2\le2p-2<p^2/4$, and likewise for $b,c$. There is no representation
+of $5$ or $10$ by three positive squares, so $0<2x_i<p$ always holds
+under the hypotheses. These are power series and the assertions apply
+for all nonnegative indices.
+\end{proof}
+
+\begin{samepage}
+For example, since $2^2+3^2+7^2=2\cdot31$ and $2\cdot31\equiv2\pmod3$,
+the coefficient of $q^{31t+6}$ in
+\[
+ Q(q^2,q^{31})Q(q^3,q^{31})Q(q^7,q^{31})
+\]
+is zero for every integer $t\ge0$. Other instances for $\varepsilon=1$
+include
+\[
+\begin{array}{c|c|c|c}
+ p&(a,b,c)& k&\text{vanishing progression}\\ \hline
+ 29&(2,3,4)&1&29t+19\\
+ 31&(2,3,7)&2&31t+6\\
+ 41&(1,2,6)&1&41t+25\\
+ 47&(2,3,9)&2&47t+1\\
+ 53&(1,4,6)&1&53t+32
+\end{array}
+\]
+where $t\ge0$ throughout. Each row is an instance of the same proof.
+\end{samepage}
+
+\section{Scope, verification and attribution}
+The sign-reversing bijection principle and the quintuple product
+identity are classical. Affine lattice involutions also occur in
+\cite{DHMY26b}. The contribution of this note is the explicit ternary
+root criterion and its congruence rule, rather than a new general
+method of proof. The examples of \cite{DHMY26a,DHMY26b} at moduli
+$13,19,31$ include triples with $|x|^2=2p$. The modulo $31$ instance
+$(1,5,6)$, for example, has roots
+$(1,5,6),(6,-1,5),(5,-6,-1)$; formula \eqref{eq:classes} gives
+vanishing classes $6,16,18$ for $\varepsilon=1$.
+An informal online note \cite{GH28877} had already sketched a
+reflection approach to that instance. A manuscript in preparation by
+Daniels and McLaughlin \cite{DMcL25}, cited by \cite{DHMY26a}, also
+treats a three-factor example. Priority for the present general
+criterion is not established; the further work announced in
+\cite{DHMY26b} may overlap it. The bibliographic review is not exhaustive.
+
+The accompanying Python program checks the residue calculation by
+finite enumeration modulo $12$ and checks examples by direct integer
+expansion of the infinite products. These tests are supplementary to
+the written proof, not a basis for a converse or a claim that the
+listed classes exhaust all possible vanishing classes.
+
+\subsection*{Acknowledgment and status}
+This research was conducted with the assistance of artificial intelligence.
+This is a preprint; no independent human mathematician has yet reviewed
+the proofs. The proof and the code may be checked independently
+using the included source and instructions.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

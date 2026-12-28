@@ -1,0 +1,6 @@
+Theorem F: exact supplementary checks
+Residue configurations modulo 12: 147456
+Sums of three positive squares, p <= 151, both signs, degree 30p: 218
+Scaled roots (normalized positive lifts), p <= 71, both signs, degree 30p: 78
+Affine-map tests with arbitrary signed integer lifts: 2616
+All checks passed. These finite checks make no claim of exhaustiveness.
