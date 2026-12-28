@@ -1,0 +1,42 @@
+{
+  "title": "A root criterion for vanishing coefficients in products of three quintuple products",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Let p ≥ 5 be prime. A vector of squared Euclidean norm p or 2p in the ternary lattice Zx + pZ³ gives explicit residue classes of vanishing or even coefficients for a product of three quintuple products. In particular, a representation a² + b² + c² equal to p or 2p by positive integers gives an explicit vanishing progression. The proof uses the classical quintuple product expansion and affine involutions of its ternary index set. The criterion is sufficient and is not claimed to be necessary.</p><p>Preprint, not peer reviewed; independent human review and priority are not established. This research was conducted with the assistance of artificial intelligence.</p>",
+  "creators": [
+    {
+      "name": "Gallouin, David",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "keywords": [
+    "quintuple product identity",
+    "vanishing coefficients",
+    "theta series",
+    "ternary quadratic forms",
+    "sums of three squares",
+    "q-series"
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "1.0",
+  "notes": "The article and documentation are CC BY 4.0; the verification program and its output are MIT-licensed. The deposit includes supplementary exact computational checks.",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2603.04666",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2606.06701",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2208.09882",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
